@@ -33,8 +33,8 @@ This project demonstrates how to use SQLAlchemy ORM to model and manage an e-com
 1. Clone the repository:
 
 ```
-git clone https://github.com/yourusername/sqlalchemy-ecommerce-example.git
-cd sqlalchemy-ecommerce-example
+git clone https://github.com/ron-ferentini/ExampleDB.git
+cd ExampleDB
 ```
 
 2. Install dependencies:
